@@ -1,39 +1,106 @@
-# 811372A-3007 Software Development, Maintenance and Operations 2025 Projects
+# Developer Identity Similarity Matching
 
-This repository contains example data and scripts showcasing data collection and processing
-for projects of the Software Development, Maintenance and Operations.
+This project identifies potential duplicate developer identities by analyzing names and email addresses. It uses a combination of string similarity, heuristics, and Latent Semantic Analysis (LSA) to compute similarity scores between developers.
 
-The three projects are:
+Unit tests ensure the correctness of name and email processing, tokenization, and similarity computation.
 
-- Project 1: Developer de-duplication
-- Project 2: Temporal centrality and monitoring metrics
-- Project 3: Temporal state detection and anomaly detection
+---
 
-## Contents
+## 📂 Project Structure
 
-- `project1devs/`: Directory with data for Project 1
-  - `devs.csv`: List of developers mined from eShopOnContainersProject
-  - `devs_similarity.csv`: Similarity tests for each pair of developers
-  - `devs_similarity_t=0.7.csv`: Similarity tests for each pair of developers with similarity threshold 0.7
-- `project1developers.py`: Script demonstrating mining developer information and Bird heuristic to determine duplicate developers
-- `project2&3traces/`: Directory with data for Projects 2 & 3
-  - `train-ticket-traces.csv`: CSV file with traces for train-ticket system from an open dataset
-  - `project2edgeflow.csv`: CSV file providing a list of real-time service calls for Project 2
-  - `project3anomaly.csv`: CSV file providing snapshot networks for service calls grouped by intervals for Project 3
-  - `project2_katz_exponential.csv`: CSV file with Temporal Katz Centrality with exponential decay
-  - `project2_katz_constant.csv`: CSV file with Temporal Katz Centrality with constant decay
-  - `project2_katz_truncated.csv`: CSV file with Temporal Katz Centrality with truncated exponential decay
-- `project2&3data.py`: Script processing raw traces into formats required by Projects 2&3
-- `project2centrality.py`: Script demonstrating temporal katz centrality on temporal edge flow network of microservice calls for Project 2
-- `project3anomaly.py`: Script demonstrating temporal state detection on temporal networks of microservice calls for Project 3
-- `requirements.txt`: List of used libraries with specified versions
+```
+SDMO Project 2/
+│ dev_similarity.py        # Main script
+│ pytest.ini               # pytest configuration
+│ README.md
+│ requirements.txt         # Dependencies
+│ tests/
+│   ├── test_processing.py
+│   ├── test_tokenization.py
+│   └── test_similarity.py
+```
+
+---
+
+## ⚡ Features
+
+* Preprocess developer names and emails (normalize, remove punctuation/accents)
+* Compute similarity scores using:
+
+  * Full name similarity
+  * First/last name similarity
+  * Email prefix similarity
+  * LSA-based semantic similarity
+* Save potential duplicate developer pairs to CSV
+* Unit tests for core functionality
+
+---
+
+## 🛠️ Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/themalikx/dev_similarity.git
+cd "dev_similarity"
+```
+
+2. Install Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+2. Update Constants
+
+```bash
+Update REPOSITORY_URL, DIRECTORY_NAME, t (threshold) and uncomment the developer downloader code.
+```
+
+---
+
+## 🚀 Running the Script
+
+The main script reads developer data from `devs/devs.csv` and outputs similarity results:
+
+```bash
+python dev_similarity.py
+```
+
+Generated CSV files:
+
+* `malik_muhammad_qasim/devs_similarity.csv` – All similarity scores
+* `malik_muhammad_qasim/devs_similarity_t=0.7.csv` – Only pairs above similarity threshold
+
+---
+
+## ✅ Running Tests
+
+Tests are located in the `tests/` folder and use `pytest`.
 
 
-## Running the scripts
+**Step:** Run all tests:
 
-The scripts were developed and tested on a Mac (UNIX) environment with Python 3.10.
-There should be no compatibility issues with running the scripts on Windows.
+```bash
+pytest -v
+```
 
-The versions of imported libraries are provided in `requirements.txt`.
+Run a specific test file:
 
-It is recommended to create a Python virtual environment and install the exact versions there.
+```bash
+pytest tests/test_processing.py -v
+```
+
+---
+
+## ⚠️ Troubleshooting
+
+* If you get `ModuleNotFoundError: No module named 'dev_similarity'`, ensure you are running tests from the project root.
+* Adding a `pytest.ini` file in the root helps pytest locate modules:
+
+```
+[pytest]
+pythonpath = .
+```
+
+---
