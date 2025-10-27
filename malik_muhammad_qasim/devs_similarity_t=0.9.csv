@@ -1,0 +1,412 @@
+name_1,email_1,name_2,email_2,c1,c2,swapped11,swapped12,lsa,c3.1,c3.2
+=,johluo@microsoft.com,=,jt.luo@mail.utoronto.ca,0.0,0.6666666666666667,1.0,1.0,0.1799534137821785,0.0,0.0
+=,johluo@microsoft.com,John Luo,johluo@microsoft.com,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+=,jt.luo@mail.utoronto.ca,John Luo,jt.luo@mail.utoronto.ca,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+=,jt.luo@mail.utoronto.ca,Jun Tao Luo,jt.luo@mail.utoronto.ca,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+ASP.NET CI,asplab@microsoft.com,ASP.NET CI,aspnetci@users.noreply.github.com,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+ASP.NET CI,asplab@microsoft.com,ASP.NET Push Bot,asplab@microsoft.com,0.5833333333333333,1.0,0.2857142857142857,0.0,0.0,1.0,0.0
+ASP.NET Push Bot,asplab@microsoft.com,ASP.NET Push Bot,noemail@noemail,1.0,0.0,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Aditya Mandaleeka,adityam@microsoft.com,Aditya Mandaleeka,adityamandaleeka@users.noreply.github.com,1.0,0.6086956521739131,0.375,0.375,0.0,1.0,1.0
+Adrian D. Alvarez,06b@users.noreply.github.com,Adrian D. Alvarez,adrian@adriandalvarez.com,1.0,0.0,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+Adrian D. Alvarez,adrian@adriandalvarez.com,Adrian Wright,adrian@compiledcoding.co.uk,0.5517241379310345,1.0,0.33333333333333337,0.2666666666666667,0.0,1.0,0.1333333333333333
+Adrian D. Alvarez,adrian@adriandalvarez.com,Adrian Wright,adrian@wright2.me.uk,0.5517241379310345,1.0,0.33333333333333337,0.2666666666666667,0.0,1.0,0.1333333333333333
+Adrian Wright,47532258+adrianwright109@users.noreply.github.com,Adrian Wright,adrian@compiledcoding.co.uk,1.0,0.4,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Adrian Wright,47532258+adrianwright109@users.noreply.github.com,Adrian Wright,adrian@wright2.me.uk,1.0,0.4,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Adrian Wright,47532258+adrianwright109@users.noreply.github.com,Adrian Wright,awright@keeresources.com,1.0,0.4516129032258065,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Adrian Wright,adrian@compiledcoding.co.uk,Adrian Wright,adrian@wright2.me.uk,1.0,1.0,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Adrian Wright,adrian@compiledcoding.co.uk,Adrian Wright,awright@keeresources.com,1.0,0.46153846153846156,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Adrian Wright,adrian@wright2.me.uk,Adrian Wright,awright@keeresources.com,1.0,0.46153846153846156,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Ajay Bhargav B,ajbaaska@microsoft.com,Ajay Bhargav Baaskaran,ajbaaska@microsoft.com,0.7777777777777778,1.0,0.19047619047619047,0.3076923076923077,0.0,1.0,0.6923076923076923
+Ajay Bhargav Baaskaran,ajaybhargavb@gmail.com,Ajay Bhargav Baaskaran,ajbaaska@microsoft.com,1.0,0.5,0.19047619047619047,0.19047619047619047,0.0,1.0,1.0
+Alex Gavrilov,alexgav@microsoft.com,alexgav,alexgav@microsoft.com,0.7,1.0,0.0,0.4,0.0,0.7272727272727273,0.0
+Ali Khalili,akyegane@gmail.com,Ali Khalili,ali.khalili@truelayer.com,1.0,0.3157894736842105,0.6,0.6,0.0,1.0,1.0
+Andre Milbradt,andremi@microsoft.com,Andre Milbradt,onegoodsausage@users.noreply.github.com,1.0,0.2857142857142857,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Andrei Amialchenia,flash2048@gmail.com,flash2048,flash2048@gmail.com,0.14814814814814814,1.0,0.0,0.19999999999999996,0.0,0.1333333333333333,0.0
+Andrei Tserakhau,andrei_tserakhau@epam.com,Andrei Tserakhau,laskoviymishka@gmail.com,1.0,0.33333333333333337,0.1333333333333333,0.1333333333333333,0.0,1.0,1.0
+Andrew Casey,acasey@microsoft.com,Andrew Casey,amcasey@users.noreply.github.com,1.0,0.9230769230769231,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Andrew Casey,acasey@microsoft.com,Andrew Casey,andrew.casey@microsoft.com,1.0,0.6666666666666667,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Andrew Casey,amcasey@users.noreply.github.com,Andrew Casey,andrew.casey@microsoft.com,1.0,0.631578947368421,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Andrew J Said,andrewjsaid@gmail.com,andrewjsaid,andrewjsaid@gmail.com,0.9166666666666666,1.0,0.0,0.5882352941176471,0.0,0.7058823529411764,0.0
+Andrew Nurse,andrew@andrewnurse.net,Andrew Stanton-Nurse,andrew@andrewnurse.net,0.7741935483870968,1.0,0.4444444444444444,0.5454545454545454,0.0,1.0,0.5882352941176471
+Andrew Nurse,andrew@andrewnurse.net,Andrew Stanton-Nurse,andrew@stanton-nurse.com,0.7741935483870968,1.0,0.4444444444444444,0.5454545454545454,0.0,1.0,0.5882352941176471
+Andrew Nurse,andrew@andrewnurse.net,Andrew White,andrew@finbuckle.com,0.6666666666666667,1.0,0.18181818181818177,0.5454545454545454,0.0,1.0,0.19999999999999996
+Andrew Nurse,andrew@andrewnurse.net,anurse,andrew@andrewnurse.net,0.6666666666666667,1.0,0.0,0.9090909090909091,0.0,0.6666666666666667,0.0
+Andrew Peters,anpete@microsoft.com,AndrewPeters,anpete@microsoft.com,0.96,1.0,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Andrew Peters,anpete@microsoft.com,anpete,anpete@microsoft.com,0.631578947368421,1.0,0.0,0.6666666666666667,0.0,0.5,0.0
+Andrew Stanton-Nurse,andrew@andrewnurse.net,Andrew Stanton-Nurse,andrew@stanton-nurse.com,1.0,1.0,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Andrew Stanton-Nurse,andrew@andrewnurse.net,Andrew Stanton-Nurse,anurse@microsoft.com,1.0,0.6666666666666667,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Andrew Stanton-Nurse,andrew@andrewnurse.net,Andrew White,andrew@finbuckle.com,0.5806451612903225,1.0,0.18181818181818177,0.4444444444444444,0.0,1.0,0.23529411764705888
+Andrew Stanton-Nurse,andrew@andrewnurse.net,anurse,andrew@andrewnurse.net,0.48,1.0,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Andrew Stanton-Nurse,andrew@stanton-nurse.com,Andrew Stanton-Nurse,anurse@microsoft.com,1.0,0.6666666666666667,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Andrew Stanton-Nurse,andrew@stanton-nurse.com,Andrew White,andrew@finbuckle.com,0.5806451612903225,1.0,0.18181818181818177,0.4444444444444444,0.0,1.0,0.23529411764705888
+Andrew Stanton-Nurse,andrew@stanton-nurse.com,anurse,andrew@andrewnurse.net,0.48,1.0,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Andrew White,andrew@finbuckle.com,anurse,andrew@andrewnurse.net,0.4444444444444444,1.0,0.0,0.18181818181818177,0.0,0.6666666666666667,0.0
+AndrewPeters,anpete@microsoft.com,anpete,anpete@microsoft.com,0.6666666666666667,1.0,0.0,0.0,0.0,0.6666666666666667,1.0
+Andriy,a.tsymbalistyi@outlook.com,Andriy Tsymbalistyi,a.tsymbalistyi@outlook.com,0.48,1.0,0.33333333333333337,0.0,0.0,1.0,0.0
+Andriy Svyryd,Andriy.Svyryd@microsoft.com,Andriy Svyryd,AndriySvyryd@users.noreply.github.com,1.0,0.96,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Andriy Svyryd,Andriy.Svyryd@microsoft.com,AndriySvyryd,Andriy.Svyryd@microsoft.com,0.96,1.0,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Andriy Svyryd,AndriySvyryd@users.noreply.github.com,AndriySvyryd,Andriy.Svyryd@microsoft.com,0.96,0.96,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Anh Thi Dao,t-anhthidao@microsoft.com,anhthidao,107068384+anhthidao@users.noreply.github.com,0.9,0.6,0.0,0.75,0.0,0.5,0.0
+Anthony Stivers,tony.stivers@gmail.com,tstivers1990,tony.stivers@gmail.com,0.5925925925925926,1.0,0.0,0.736842105263158,0.0,0.10526315789473684,0.0
+Anton Firszov,Anton.Firszov@microsoft.com,Anton Firszov,antonfir@gmail.com,1.0,0.5714285714285714,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Anton Piskunov,anton.piskunov@microsoft.com,Anton Piskunov,antonpis@microsoft.com,1.0,0.7272727272727273,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Aristarkh Zagorodnikov,xm-github@x-infinity.com,Aristarkh Zagorodnikov,xm@drive.net,1.0,0.0,0.38095238095238093,0.38095238095238093,0.0,1.0,1.0
+Artak,34246760+mkArtakMSFT@users.noreply.github.com,Artak Mkrtchyan,34246760+mkArtakMSFT@users.noreply.github.com,0.5,1.0,0.4285714285714286,0.0,0.0,1.0,0.0
+Artak Mkrtchyan,34246760+mkArtakMSFT@users.noreply.github.com,Artak Mkrtchyan,artakm@corp.microsoft.com,1.0,0.3076923076923077,0.4285714285714286,0.4285714285714286,0.0,1.0,1.0
+Artak Mkrtchyan,34246760+mkArtakMSFT@users.noreply.github.com,Artak Mkrtchyan,artakm@microsoft.com,1.0,0.3076923076923077,0.4285714285714286,0.4285714285714286,0.0,1.0,1.0
+Artak Mkrtchyan,artakm@corp.microsoft.com,Artak Mkrtchyan,artakm@microsoft.com,1.0,1.0,0.4285714285714286,0.4285714285714286,0.0,1.0,1.0
+Arthur Vickers,ajcvickers@hotmail.com,ajcvickers,ajcvickers@hotmail.com,0.6666666666666667,1.0,0.0,0.8235294117647058,0.0,0.25,0.0
+Arvin Kahbazi,A.Kahbazi@gmail.com,Arvin Kahbazi,akahbazi@gmail.com,1.0,0.7058823529411764,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Arvin Kahbazi,A.Kahbazi@gmail.com,Kahbazi,A.Kahbazi@gmail.com,0.7,1.0,0.0,1.0,0.0,0.33333333333333337,0.0
+Arvin Kahbazi,A.Kahbazi@gmail.com,Kahbazi,a.kahbazi@gmail.com,0.7,1.0,0.0,1.0,0.0,0.33333333333333337,0.0
+Arvin Kahbazi,akahbazi@gmail.com,Kahbazi,a.kahbazi@gmail.com,0.7,0.9411764705882353,0.0,1.0,0.0,0.33333333333333337,0.0
+Arvin Kahbazi,akahbazi@gmail.com,Kahbazi,akahbazi@gmail.com,0.7,1.0,0.0,1.0,0.0,0.33333333333333337,0.0
+BArthur1972,82739341+BArthur1972@users.noreply.github.com,Bethel Arthur,82739341+BArthur1972@users.noreply.github.com,0.5833333333333333,1.0,0.7058823529411764,0.0,0.0,0.3529411764705882,0.0
+Barry Dorrans,barry.dorrans@microsoft.com,Barry Dorrans,barryd@idunno.org,1.0,0.631578947368421,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Barry Dorrans,barry.dorrans@microsoft.com,Barry Dorrans,bdorrans@microsoft.com,1.0,0.7619047619047619,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Barry Dorrans,barry.dorrans@microsoft.com,Barry Dorrans,github.com@idunno.org,1.0,0.26086956521739135,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Barry Dorrans,barryd@idunno.org,Barry Dorrans,bdorrans@microsoft.com,1.0,0.4285714285714286,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Barry Dorrans,barryd@idunno.org,Barry Dorrans,github.com@idunno.org,1.0,0.125,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Barry Dorrans,bdorrans@microsoft.com,Barry Dorrans,github.com@idunno.org,1.0,0.2222222222222222,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Bartosz Sendek,barsen97@gmail.com,Bartosz Sendek,sendek.bartosz@gmail.com,1.0,0.36363636363636365,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Braden MacBeth,160416277+MythoclastBM@users.noreply.github.com,Braden MacBeth,mythoclast_bm@outlook.com,1.0,0.5142857142857142,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Brennan,brecon@microsoft.com,Brennan,brennan@Brennans-MacBook-Air.local,1.0,0.6153846153846154,0.0,0.0,0.0,1.0,1.0
+Brennan,brecon@microsoft.com,Brennan Conroy,brecon@microsoft.com,0.6666666666666667,1.0,0.15384615384615385,0.0,0.0,1.0,0.0
+Brennan,brecon@microsoft.com,BrennanConroy,brecon@microsoft.com,0.7,1.0,0.0,0.0,0.0,0.7,1.0
+Brennan Conroy,Brennan Conroy,Brennan Conroy,brecon@microsoft.com,1.0,0.4,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Brennan Conroy,Brennan Conroy,BrennanConroy,brecon@microsoft.com,0.962962962962963,0.4,0.0,0.631578947368421,0.0,0.7,0.0
+Brennan Conroy,Brennan Conroy,BrennanConroy,zillow@Brennans-MacBook-Air.local,0.962962962962963,0.09999999999999998,0.0,0.631578947368421,0.0,0.7,0.0
+Brennan Conroy,brecon@microsoft.com,BrennanConroy,brecon@microsoft.com,0.962962962962963,1.0,0.0,0.631578947368421,0.0,0.7,0.0
+Brennan Conroy,brecon@microsoft.com,BrennanConroy,zillow@Brennans-MacBook-Air.local,0.962962962962963,0.16666666666666663,0.0,0.631578947368421,0.0,0.7,0.0
+BrennanConroy,brecon@microsoft.com,BrennanConroy,zillow@Brennans-MacBook-Air.local,1.0,0.16666666666666663,0.0,0.0,0.0,1.0,1.0
+Brian Chavez,bchavez@bitarmory.com,bchavez,bchavez@bitarmory.com,0.736842105263158,1.0,0.0,0.9230769230769231,0.0,0.33333333333333337,0.0
+Brice Lambson,brice@bricelam.net,Brice Lambson,bricelam@microsoft.com,1.0,0.7692307692307692,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Brice Lambson,brice@bricelam.net,Brice Lambson,bricelam@outlook.com,1.0,0.7692307692307692,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Brice Lambson,brice@bricelam.net,Brice Lambson,bricelam@users.noreply.github.com,1.0,0.7692307692307692,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Brice Lambson,bricelam@microsoft.com,Brice Lambson,bricelam@outlook.com,1.0,1.0,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Brice Lambson,bricelam@microsoft.com,Brice Lambson,bricelam@users.noreply.github.com,1.0,1.0,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Brice Lambson,bricelam@outlook.com,Brice Lambson,bricelam@users.noreply.github.com,1.0,1.0,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Bruno Oliveira,brolivei@microsoft.com,Bruno Oliveira,brunolins16@users.noreply.github.com,1.0,0.5263157894736843,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Carlos J. Aliaga,carlos@cjaliaga.net,Carlos Jiménez Aliaga,carlos@cjaliaga.net,0.8333333333333334,1.0,0.19999999999999996,0.2857142857142857,0.0,1.0,0.7272727272727273
+Carmelo Messina,carmelo.messina@uazo.it,uazo,carmelo.messina@uazo.it,0.21052631578947367,1.0,0.0,0.18181818181818177,0.0,0.36363636363636365,0.0
+Cera Samson,cerasamson@gmail.com,Cera Samson,t-samsoncera@microsoft.com,1.0,0.5454545454545454,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Cesar Blum Silveira,cesarbs@gmail.com,Cesar Blum Silveira,cesars@microsoft.com,1.0,0.9230769230769231,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Cédric Luthi,cedric.luthi@gmail.com,Cédric Luthi,cedric.luthi@gmail.com,1.0,1.0,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Chad Tolkien,chad@sodadigital.com.au,Chad Tolkien,chad@tolkien.id.au,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+Chris,362037+ChrisAnn@users.noreply.github.com,Chris,christopher.lopes@gmail.com,1.0,0.25,0.0,0.0,0.0,1.0,1.0
+Chris,362037+ChrisAnn@users.noreply.github.com,Chris/0,chrisoverzero@me.com,0.9090909090909091,0.2857142857142857,0.0,0.0,0.0,0.9090909090909091,1.0
+Chris,christopher.lopes@gmail.com,Chris/0,chrisoverzero@me.com,0.9090909090909091,0.6,0.0,0.0,0.0,0.9090909090909091,1.0
+Chris Baudin,9586943+CBaud@users.noreply.github.com,Chris Baudin,cbaud@microsoft.com,1.0,0.33333333333333337,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Chris Klug,chris@59north.com,Chris Pickford,chris@luminousuk.com,0.5833333333333333,1.0,0.3076923076923077,0.0,0.0,1.0,0.16666666666666663
+Chris R,Tratcher@Outlook.com,Chris R,Tratcher@outlook.com,1.0,1.0,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Chris R,Tratcher@Outlook.com,Chris R,tratcher@hotmail.com,1.0,0.875,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Chris R,Tratcher@Outlook.com,Chris Ross,Tratcher@Outlook.com,0.8235294117647058,1.0,0.4444444444444444,0.33333333333333337,0.0,1.0,0.4
+Chris R,Tratcher@Outlook.com,Chris Ross,tratcher@outlook.com,0.8235294117647058,1.0,0.4444444444444444,0.33333333333333337,0.0,1.0,0.4
+Chris R,Tratcher@Outlook.com,Tratcher,Tratcher@users.noreply.github.com,0.4,1.0,0.0,0.2222222222222222,0.0,0.46153846153846156,0.0
+Chris R,Tratcher@outlook.com,Chris R,tratcher@hotmail.com,1.0,0.875,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Chris R,Tratcher@outlook.com,Chris Ross,Tratcher@Outlook.com,0.8235294117647058,1.0,0.4444444444444444,0.33333333333333337,0.0,1.0,0.4
+Chris R,Tratcher@outlook.com,Chris Ross,tratcher@outlook.com,0.8235294117647058,1.0,0.4444444444444444,0.33333333333333337,0.0,1.0,0.4
+Chris R,Tratcher@outlook.com,Tratcher,Tratcher@users.noreply.github.com,0.4,1.0,0.0,0.2222222222222222,0.0,0.46153846153846156,0.0
+Chris R,tratcher@hotmail.com,Chris Ross,tratcher@outlook.com,0.8235294117647058,1.0,0.4444444444444444,0.33333333333333337,0.0,1.0,0.4
+Chris Ross,Tratcher@Outlook.com,Chris Ross,chrross@microsoft.com,1.0,0.4,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Chris Ross,Tratcher@Outlook.com,Chris Ross,tratcher@outlook.com,1.0,1.0,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Chris Ross,Tratcher@Outlook.com,Tratcher,Tratcher@users.noreply.github.com,0.33333333333333337,1.0,0.0,0.16666666666666663,0.0,0.46153846153846156,0.0
+Chris Ross,chrross@microsoft.com,Chris Ross,tratcher@outlook.com,1.0,0.4,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Chris Ross,chrross@microsoft.com,Chris Ross (ASP.NET),chrross@microsoft.com,0.7407407407407407,1.0,0.25,0.4444444444444444,0.0,1.0,0.5333333333333333
+Chris Ross,chrross@microsoft.com,Chris Ross (WEB TOOLS),chrross@microsoft.com,0.6666666666666667,1.0,0.21052631578947367,0.4444444444444444,0.0,1.0,0.4444444444444444
+Chris Ross (ASP.NET),chrross@microsoft.com,Chris Ross (WEB TOOLS),chrross@microsoft.com,0.7027027027027026,1.0,0.21052631578947367,0.25,0.0,1.0,0.56
+Christian Weiss,c.weiss@c3-ls.com,Christian Weiss,christian@chwe.at,1.0,0.375,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Christian Weiss,christian@chwe.at,Christian Wenz,christian@wenz.org,0.8275862068965517,1.0,0.15384615384615385,0.2857142857142857,0.0,1.0,0.4444444444444444
+Christian Wenz,christian@wenz.org,Christian Wenz,info@christianwenz.de,1.0,0.0,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Damian Edwards,damian@damianedwards.com,DamianEdwards,damian@damianedwards.com,0.962962962962963,1.0,0.0,0.7,0.0,0.631578947368421,0.0
+Damian Edwards,damian@damianedwards.com,damianedwards,damian@damianedwards.com,0.962962962962963,1.0,0.0,0.7,0.0,0.631578947368421,0.0
+DamianEdwards,damian@damianedwards.com,damianedwards,damian@damianedwards.com,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+Damir Ainullin,damirainullin@outlook.com,DamirAinullin,damirainullin@outlook.com,0.962962962962963,1.0,0.0,0.7619047619047619,0.0,0.5555555555555556,0.0
+Dan Friedman,MisinformedDNA@users.noreply.github.com,Dan Friedman,dan@fantasticfriedmans.com,1.0,0.11764705882352944,0.5454545454545454,0.5454545454545454,0.0,1.0,1.0
+Dan Kirkham,herecy@live.co.uk,herecydev,herecy@live.co.uk,0.09999999999999998,1.0,0.0,0.125,0.0,0.16666666666666663,0.0
+Daniel A. White,daniel@whitefamily.in,Daniel Lo Nigro,daniel@dan.cx,0.6206896551724138,1.0,0.2857142857142857,0.46153846153846156,0.0,1.0,0.2666666666666667
+Daniel Genkin,104801075+Daniel-Genkin-MS-2@users.noreply.github.com,Daniel-Genkin-MS-2,104801075+Daniel-Genkin-MS-2@users.noreply.github.com,0.8571428571428572,1.0,0.0,0.5714285714285714,0.0,0.5714285714285714,0.0
+Daniel Roth,danroth27@hotmail.com,Daniel Roth,daroth@microsoft.com,1.0,0.8,0.0,0.0,0.0,1.0,1.0
+Daniel Roth,danroth27@hotmail.com,danroth27,danroth27@hotmail.com,0.7,1.0,0.0,0.6153846153846154,0.0,0.4,0.0
+Daniel Roth,daroth@microsoft.com,danroth27,daroth@microsoft.com,0.7,1.0,0.0,0.6153846153846154,0.0,0.4,0.0
+Daria Tiurina,dariatiurina@microsoft.com,Daria Tiurina,dasaturinp@gmail.com,1.0,0.7272727272727273,0.5,0.5,0.0,1.0,1.0
+David,davidfallah1@gmail.com,cdavid,catalindavid2003@gmail.com,0.9090909090909091,0.3571428571428571,0.0,0.0,0.0,0.9090909090909091,1.0
+David Blankenbush,davidb@viocare.com,David Cumps,david@cumps.be,0.5714285714285714,0.9090909090909091,0.0,0.125,0.0,1.0,0.25
+David Blankenbush,davidb@viocare.com,David Gardiner,david@gardiner.net.au,0.5806451612903225,0.9090909090909091,0.3076923076923077,0.125,0.0,1.0,0.3157894736842105
+David Blankenbush,davidb@viocare.com,David Kujawski,david@kujawski.ws,0.5806451612903225,0.9090909090909091,0.3076923076923077,0.125,0.0,1.0,0.3157894736842105
+David Blankenbush,davidb@viocare.com,David Rovani,david@rovani.net,0.5517241379310345,0.9090909090909091,0.36363636363636365,0.125,0.0,1.0,0.23529411764705888
+David Blankenbush,davidb@viocare.com,dtkujawski,david@kujawski.ws,0.2962962962962963,0.9090909090909091,0.0,0.2857142857142857,0.0,0.4,0.0
+David Cumps,david@cumps.be,David Gardiner,david@gardiner.net.au,0.48,1.0,0.3076923076923077,0.0,0.0,1.0,0.0
+David Cumps,david@cumps.be,David Kujawski,david@kujawski.ws,0.64,1.0,0.3076923076923077,0.0,0.0,1.0,0.3076923076923077
+David Cumps,david@cumps.be,David Rovani,david@rovani.net,0.5217391304347826,1.0,0.36363636363636365,0.0,0.0,1.0,0.0
+David Cumps,david@cumps.be,dtkujawski,david@kujawski.ws,0.2857142857142857,1.0,0.0,0.2666666666666667,0.0,0.4,0.0
+David Gardiner,david@gardiner.net.au,David Kujawski,david@kujawski.ws,0.5714285714285714,1.0,0.3076923076923077,0.3076923076923077,0.0,1.0,0.25
+David Gardiner,david@gardiner.net.au,David Rovani,david@rovani.net,0.6153846153846154,1.0,0.36363636363636365,0.3076923076923077,0.0,1.0,0.2857142857142857
+David Gardiner,david@gardiner.net.au,dtkujawski,david@kujawski.ws,0.25,1.0,0.0,0.2222222222222222,0.0,0.4,0.0
+David Kujawski,david@kujawski.ws,David Rovani,david@rovani.net,0.6153846153846154,1.0,0.36363636363636365,0.3076923076923077,0.0,1.0,0.2857142857142857
+David Kujawski,david@kujawski.ws,dtkujawski,david@kujawski.ws,0.75,1.0,0.0,0.8888888888888888,0.0,0.4,0.0
+David Peden,david.peden@q2ebanking.com,David Peden,davidpeden3@gmail.com,1.0,0.9090909090909091,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+David Rovani,david@rovani.net,dtkujawski,david@kujawski.ws,0.2727272727272727,1.0,0.0,0.25,0.0,0.4,0.0
+Davide Donadello,Dona278@users.noreply.github.com,Dona278,Dona278@users.noreply.github.com,0.34782608695652173,1.0,0.0,0.5,0.0,0.3076923076923077,0.0
+Dennis Daume,daume.dennis@gmail.com,Dennis Daume,dennis@getmimo.com,1.0,0.6666666666666667,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Derek,tuespetre@users.noreply.github.com,Derek Gray,tuespetre@users.noreply.github.com,0.6666666666666667,1.0,0.2222222222222222,0.0,0.0,1.0,0.0
+Derek Gray,dgray90@live.com,Derek Gray,tuespetre@users.noreply.github.com,1.0,0.125,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Diego Vega,diego.vega.1@gmail.com,Diego Vega,diego.vega@microsoft.com,1.0,0.9090909090909091,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+Dorin Andreica,d.andreica@iaea.org,Dorin Andreica,dorin.andreica@gmail.com,1.0,0.8333333333333334,0.46153846153846156,0.46153846153846156,0.0,1.0,1.0
+DotNet Bot,dn-bot@microsoft.com,dotnet bot,dotnet-bot@dotnetfoundation.org,1.0,0.75,0.4444444444444444,0.4444444444444444,0.0,1.0,1.0
+DotNet Bot,dn-bot@microsoft.com,dotnet-bot,dotnet-bot@microsoft.com,0.9473684210526316,0.75,0.0,0.5,0.0,0.8,0.0
+Doug Bunting,6431421+dougbu@users.noreply.github.com,Doug Bunting,dougbu@microsoft.com,1.0,0.6,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Doug Bunting,6431421+dougbu@users.noreply.github.com,Doug Bunting,drb24@cornell.edu,1.0,0.21052631578947367,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Doug Bunting,dougbu@microsoft.com,Doug Bunting,drb24@cornell.edu,1.0,0.36363636363636365,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Doug Bunting,dougbu@microsoft.com,Doug Bunting (AAPT),dougbu@microsoft.com,0.8275862068965517,1.0,0.25,0.36363636363636365,0.0,1.0,0.736842105263158
+Doug Bunting,dougbu@microsoft.com,dougbu,dougbu@microsoft.com,0.6666666666666667,1.0,0.0,0.3076923076923077,0.0,0.8,0.0
+Doug Bunting (AAPT),dougbu@microsoft.com,dougbu,dougbu@microsoft.com,0.5217391304347826,1.0,0.0,0.2222222222222222,0.0,0.8,0.0
+Dylan Dmitri Gray,d.dylan.g@gmail.com,DylanDmitri,d.dylan.g@gmail.com,0.7857142857142857,1.0,0.0,0.5454545454545454,0.0,0.625,0.0
+Eddy Nakamura,eddynaka@gmail.com,Eddy Nakamura,ednakamu@microsoft.com,1.0,0.75,0.0,0.0,0.0,1.0,1.0
+Eilon Lipton,Eilon@users.noreply.github.com,Eilon Lipton,elipton@microsoft.com,1.0,0.5,0.5454545454545454,0.5454545454545454,0.0,1.0,1.0
+Flying Wraptor,Wraptor@wheezie.be,Wraptor,wraptor@wheezie.be,0.6666666666666667,1.0,0.0,1.0,0.0,0.0,0.0
+Giovanni Braconi,giov.braconi@gmail.com,Giovanni Braconi,thumpback2002.it@gmail.com,1.0,0.2857142857142857,0.4,0.4,0.0,1.0,1.0
+Glenn,glennc@microsoft.com,Glenn Condron,glennc@microsoft.com,0.5555555555555556,1.0,0.33333333333333337,0.0,0.0,1.0,0.0
+Glenn,glennc@microsoft.com,Glenn F. Henriksen,glenn@henriksen.no,0.4545454545454546,0.9090909090909091,0.375,0.0,0.0,1.0,0.0
+Glenn,glennc@microsoft.com,glennc,glennc@microsoft.com,0.9090909090909091,1.0,0.0,0.0,0.0,0.9090909090909091,1.0
+Glenn Condron,glennc@microsoft.com,Glenn F. Henriksen,glenn@henriksen.no,0.6,0.9090909090909091,0.375,0.33333333333333337,0.0,1.0,0.33333333333333337
+Glenn Condron,glennc@microsoft.com,glennc,glennc@microsoft.com,0.631578947368421,1.0,0.0,0.3076923076923077,0.0,0.9090909090909091,0.0
+Glenn F. Henriksen,glenn@henriksen.no,glennc,glennc@microsoft.com,0.4347826086956522,0.9090909090909091,0.0,0.3529411764705882,0.0,0.9090909090909091,0.0
+Gordon Beeming,gordon@beeming.co.za,Steve Gordon,sgordon@hotmail.co.uk,0.46153846153846156,0.9230769230769231,1.0,0.33333333333333337,0.0,0.0,0.15384615384615385
+GrabYourPitchforks,levib@yahoo.com,Levi B,levib@yahoo.com,0.08333333333333337,1.0,0.10526315789473684,0.0,0.0,0.09090909090909094,0.0
+GrabYourPitchforks,levib@yahoo.com,Levi Broderick,levib@yahoo.com,0.375,1.0,0.4444444444444444,0.0,0.0,0.09090909090909094,0.0
+Grahame Horner,Grahame.Horner@gabriel-systems.net,Grahame Horner,grahamehorner@users.noreply.github.com,1.0,0.8148148148148149,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Gurgen Hakobyan,hakobyan.gurgen@gmail.com,gurgen,hakobyan.gurgen@gmail.com,0.5714285714285714,1.0,0.0,0.1428571428571429,0.0,1.0,0.0
+Hao Kung,HaoK@users.noreply.github.com,Hao Kung,haok@microsoft.com,1.0,0.5,0.0,0.0,0.0,1.0,1.0
+Harley Adams,Harley-Adams@users.noreply.github.com,Harley Adams,hadams@microsoft.com,1.0,0.5555555555555556,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Harsh Gupta,harshg@microsoft.com,harshgMSFT,harshg@microsoft.com,0.6666666666666667,1.0,0.0,0.2666666666666667,0.0,0.6666666666666667,0.0
+Henk Mollema,henk@novusoft.nl,Henk Mollema,henkmollema@gmail.com,1.0,0.5333333333333333,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Hisham Abdullah Bin Ateya,hishamco_2007@hotmail.com,Hisham Bin Ateya,hishamco_2007@hotmail.com,0.7804878048780488,1.0,0.2666666666666667,0.25,0.0,1.0,0.6666666666666667
+Hisham Abdullah Bin Ateya,hishamco_2007@hotmail.com,Hisham Bin Ateya,hishamco_2007@yahoo.com,0.7804878048780488,1.0,0.2666666666666667,0.25,0.0,1.0,0.6666666666666667
+Hisham Abdullah Bin Ateya,hishamco_2007@hotmail.com,hishamco,hishamco_2007@hotmail.com,0.36363636363636365,1.0,0.0,0.23076923076923073,0.0,0.8571428571428572,0.0
+Hisham Abdullah Bin Ateya,hishamco_2007@hotmail.com,hishamco,hishamco_2007@yahoo.com,0.36363636363636365,1.0,0.0,0.23076923076923073,0.0,0.8571428571428572,0.0
+Hisham Bin Ateya,hishamco_2007@hotmail.com,Hisham Bin Ateya,hishamco_2007@yahoo.com,1.0,1.0,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+Hisham Bin Ateya,hishamco_2007@hotmail.com,hishamco,hishamco_2007@hotmail.com,0.5,1.0,0.0,0.23529411764705888,0.0,0.8571428571428572,0.0
+Hisham Bin Ateya,hishamco_2007@hotmail.com,hishamco,hishamco_2007@yahoo.com,0.5,1.0,0.0,0.23529411764705888,0.0,0.8571428571428572,0.0
+Hisham Bin Ateya,hishamco_2007@yahoo.com,hishamco,hishamco_2007@hotmail.com,0.5,1.0,0.0,0.23529411764705888,0.0,0.8571428571428572,0.0
+Hisham Bin Ateya,hishamco_2007@yahoo.com,hishamco,hishamco_2007@yahoo.com,0.5,1.0,0.0,0.23529411764705888,0.0,0.8571428571428572,0.0
+Huei Feng,34702552+hueifeng@users.noreply.github.com,Huei Feng,695979933@qq.com,1.0,0.07692307692307687,0.25,0.25,0.0,1.0,1.0
+Igor Velikorossov,RussKie@users.noreply.github.com,Igor Velikorossov,igor.velikorossov@microsoft.com,1.0,0.16666666666666663,0.375,0.375,0.0,1.0,1.0
+Ikebe Shodai,SIkebe@users.noreply.github.com,SIkebe,SIkebe@users.noreply.github.com,0.5555555555555556,1.0,0.0,0.33333333333333337,0.0,0.9090909090909091,0.0
+Isaac Levin,8878502+isaac2004@users.noreply.github.com,Isaac Levin,isaac.r.levin@gmail.com,1.0,0.33333333333333337,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Ivan Zlatanov,ivan@zlatanov.net,ivankarpey,ivan@centaurea.io,0.4347826086956522,1.0,0.0,0.2222222222222222,0.0,0.5714285714285714,0.0
+Ivano Scifoni,iscifoni@libero.it,ivano scifoni,iscifoni@libero.it,1.0,1.0,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Ivaylo Kenov,ivaylo.kenov@gmail.com,apxoht,ivaylo.kenov@gmail.com,0.2222222222222222,1.0,0.0,0.18181818181818177,0.0,0.33333333333333337,0.0
+JC Aguilera,juanam@microsoft.com,juanam,juanam@microsoft.com,0.3529411764705882,1.0,0.0,0.2857142857142857,0.0,0.25,0.0
+Jacob Bundgaard,jacob@jacobbundgaard.dk,Jacob Bundgaard,jbu@templafy.com,1.0,0.5,0.1428571428571429,0.1428571428571429,0.0,1.0,1.0
+Jacob Bundgaard,jacob@jacobbundgaard.dk,Jacob Foshee,jacobf@gmail.com,0.4444444444444444,0.9090909090909091,0.18181818181818177,0.1428571428571429,0.0,1.0,0.0
+Jacques Eloff,joeloff@microsoft.com,Jacques Eloff,joeloff@users.noreply.github.com,1.0,1.0,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+James Chambers,james@jameschambers.com,James Newton-King,james@newtonking.com,0.4666666666666667,1.0,0.1333333333333333,0.6153846153846154,0.0,1.0,0.11111111111111116
+James Newton-King,James.NewtonKing@microsoft.com,James Newton-King,james@newtonking.com,1.0,0.38095238095238093,0.1333333333333333,0.1333333333333333,0.0,1.0,1.0
+Jan Jones,janjones@microsoft.com,Jan Joneš,jjones@outlook.cz,1.0,0.8571428571428572,0.5,0.5,0.0,1.0,1.0
+Jan Vorlicek,jan.vorlicek@volny.cz,Jan Vorlicek,janvorli@microsoft.com,1.0,0.8,0.0,0.0,0.0,1.0,1.0
+Jaspreet Bagga,jbagga93@live.ca,Jass Bagga,jbagga93@live.ca,0.75,1.0,0.15384615384615385,0.2222222222222222,0.0,0.5,1.0
+Jaspreet Bagga,jbagga93@live.ca,jbagga,jbagga93@live.ca,0.6,1.0,0.0,0.9090909090909091,0.0,0.2857142857142857,0.0
+Jass Bagga,jabagga@microsoft.com,Jass Bagga,jbagga93@live.ca,1.0,0.8,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Jass Bagga,jbagga93@live.ca,jbagga,jbagga93@live.ca,0.75,1.0,0.0,0.9090909090909091,0.0,0.4,0.0
+Javier Calvarro Nelson,jacalvar@microsoft.com,jacalvar,jacalvar@microsoft.com,0.5333333333333333,1.0,0.0,0.5217391304347826,0.0,0.5714285714285714,0.0
+Javier Calvarro Nelson,jacalvar@microsoft.com,javiercn,jacalvar@microsoft.com,0.5333333333333333,1.0,0.0,0.34782608695652173,0.0,0.8571428571428572,0.0
+Jeffiy,zhangmin6105@qq.com,zhangmm,zhangmin6105@qq.com,0.0,1.0,0.0,0.0,0.0,0.0,1.0
+Jeremy Koritzinsky,jekoritz@microsoft.com,Jeremy Koritzinsky,jkoritzinsky@gmail.com,1.0,0.7,0.23529411764705888,0.23529411764705888,0.0,1.0,1.0
+Jeremy Skinner,jeremy@jeremyskinner.co.uk,lundog,jeremy@lundy.us,0.09999999999999998,1.0,0.0,0.15384615384615385,0.0,0.0,0.0
+Jiří Kanda,kanda@havit.cz,"Kanda, Jiří",kanda@havit.cz,0.5,1.0,1.0,1.0,0.0,0.0,0.0
+John Beisner,jbeisner@microsoft.com,John Beisner,johnbeisner@users.noreply.github.com,1.0,0.8421052631578947,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+John Luo,johluo@microsoft.com,John Luo,jt.luo@mail.utoronto.ca,1.0,0.6666666666666667,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+John Luo,jt.luo@mail.utoronto.ca,Jun Tao Luo,jt.luo@mail.utoronto.ca,0.631578947368421,1.0,0.18181818181818177,0.33333333333333337,0.0,0.5714285714285714,0.6
+John Rowley,john@johnrowley.co,John Rowley,johnrowleyster@gmail.com,1.0,0.4444444444444444,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Jonathan Giles,jonathan@jonathangiles.net,Jonathan Underwood,jonathan@jyunderwood.com,0.625,1.0,0.11764705882352944,0.0,0.0,1.0,0.1428571428571429
+Joonas Westlin,joonas.westlin@onsight.fi,Joonas Westlin,juunas11@users.noreply.github.com,1.0,0.36363636363636365,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Justin Baur,136baur@gmail.com,Justin Baur,admin@justinbaur.com,1.0,0.0,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Justin Kotalik,Justin Kotalik,Justin Kotalik,jkotalik12@gmail.com,1.0,0.5,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,Justin Kotalik,Justin Kotalik,jkotalik@users.noreply.github.com,1.0,0.5454545454545454,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,Justin Kotalik,Justin Kotalik,jukotali@microsoft.com,1.0,0.5454545454545454,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,Justin Kotalik,Justin Kotalik,t-jukota@microsoft.com,1.0,0.36363636363636365,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jkotalik12@gmail.com,Justin Kotalik,jkotalik@users.noreply.github.com,1.0,0.8888888888888888,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jkotalik12@gmail.com,Justin Kotalik,jukotali@microsoft.com,1.0,0.7777777777777778,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jkotalik12@gmail.com,Justin Kotalik,t-jukota@microsoft.com,1.0,0.5555555555555556,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jkotalik@users.noreply.github.com,Justin Kotalik,jukotali@microsoft.com,1.0,0.875,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jkotalik@users.noreply.github.com,Justin Kotalik,t-jukota@microsoft.com,1.0,0.625,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,jukotali@microsoft.com,Justin Kotalik,t-jukota@microsoft.com,1.0,0.75,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Justin Kotalik,t-jukota@microsoft.com,ZestyBread,t-jukota@microsoft.com,0.25,1.0,0.0,0.23529411764705888,0.0,0.25,0.0
+Kahbazi,A.Kahbazi@gmail.com,Kahbazi,a.kahbazi@gmail.com,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+Kahbazi,A.Kahbazi@gmail.com,Kahbazi,akahbazi@gmail.com,1.0,0.7058823529411764,0.0,0.0,0.0,1.0,1.0
+Kahbazi,a.kahbazi@gmail.com,Kahbazi,akahbazi@gmail.com,1.0,0.9411764705882353,0.0,0.0,0.0,1.0,1.0
+Kai Ruhnau,Kai.Ruhnau@live.com,Kai Ruhnau,kai.ruhnau@live.com,1.0,1.0,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Kai Ruhnau,Kai.Ruhnau@live.com,Kai Ruhnau,kai.ruhnau@target-sg.com,1.0,0.8,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Kai Ruhnau,kai.ruhnau@live.com,Kai Ruhnau,kai.ruhnau@target-sg.com,1.0,1.0,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Karim Salem,karimsalem@microsoft.com,karimsalem1,94654063+karimsalem1@users.noreply.github.com,0.9090909090909091,0.6666666666666667,0.0,0.625,0.0,0.625,0.0
+Ken Dale,ken@kendaleiv.com,Ken Dale,kendale@microsoft.com,1.0,0.6,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Keven van Zuijlen,kevenvz1@gmail.com,Keven van Zuijlen,vanzuijlen@dhd.nl,1.0,0.33333333333333337,0.375,0.375,0.0,1.0,1.0
+Kevin Dockx,kevin.dockx@gmail.com,KevinDockx,kevin.dockx@gmail.com,0.9523809523809523,1.0,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Kevin Pilch,kevinpi@microsoft.com,Kevin Pilch,me@pilchie.com,1.0,0.0,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Kiran Challa,kichalla@github.com,Kiran Challa,kichalla@microsoft.com,1.0,1.0,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Kiran Challa,kichalla@github.com,Kiran Challa,kichalla@users.noreply.github.com,1.0,1.0,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Kiran Challa,kichalla@microsoft.com,Kiran Challa,kichalla@users.noreply.github.com,1.0,1.0,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Kirill Osenkov,KirillOsenkov@users.noreply.github.com,Kirill Osenkov,github@osenkov.com,1.0,0.0,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Kirk Larkin,6025110+serpent5@users.noreply.github.com,Kirk Larkin,serpent5@pm.me,1.0,0.6666666666666667,0.4,0.4,0.0,1.0,1.0
+Kirthi Krishnamraju,kirthik@microsoft.com,kirthik,kirthik@microsoft.com,0.5384615384615384,1.0,0.0,0.3157894736842105,0.0,0.9230769230769231,0.0
+Konstantin,KonstantinAlexeevich@outlook.com,Konstantin S,havendv@gmail.com,0.9090909090909091,0.2222222222222222,0.18181818181818177,0.0,0.0,1.0,0.0
+Kristian Hellang,kristian.hellang@iris.no,Kristian Hellang,kristian@hellang.com,1.0,0.6666666666666667,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+Kristian Hellang,kristian.hellang@iris.no,Kristian Hellang,kristian@identitystream.com,1.0,0.6666666666666667,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+Kristian Hellang,kristian@hellang.com,Kristian Hellang,kristian@identitystream.com,1.0,1.0,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+Kévin Chalet,PinpointTownes@users.noreply.github.com,Kévin Chalet,kevinchalet@gmail.com,1.0,0.24,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Kévin Chalet,kevinchalet@gmail.com,Pinpoint,kevinchalet@gmail.com,0.30000000000000004,1.0,0.0,0.1428571428571429,0.0,0.3076923076923077,0.0
+Lars Hanisch,flensrocker@users.noreply.github.com,Lars Hanisch,lars.hanisch@b-soft.de,1.0,0.34782608695652173,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Levi B,levib@yahoo.com,Levi Broderick,levib@yahoo.com,0.6,1.0,0.3076923076923077,0.0,0.0,1.0,0.19999999999999996
+Levi Broderick,GrabYourPitchforks@users.noreply.github.com,Levi Broderick,levib@yahoo.com,1.0,0.08695652173913049,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Louis DeJardin,lodejard@microsoft.com,Louis DeJardin,louis.dejardin@gmail.com,1.0,0.7272727272727273,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Luke Latham,1622880+guardrex@users.noreply.github.com,Luke Latham,llatham@aquent.com,1.0,0.08695652173913049,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Mads Kristensen,madskristensen@users.noreply.github.com,Mads Kristiansen,143873+madskristiansen@users.noreply.github.com,0.9032258064516129,0.7222222222222222,0.2666666666666667,0.1428571428571429,0.0,1.0,0.8571428571428572
+Marcus Bowyer,marcus@tarukino.com,Marcus Pedersen,marcus@mpedersen.me,0.6428571428571428,1.0,0.2857142857142857,0.16666666666666663,0.0,1.0,0.2857142857142857
+Mark Dixon,mark@markdixon.tech,Mark Seemann,mark@ploeh.dk,0.5454545454545454,1.0,0.36363636363636365,0.0,0.0,1.0,0.16666666666666663
+Mark Dixon,mark@markdixon.tech,MarkCBB,mark@markcortada.com,0.47058823529411764,1.0,0.0,0.0,0.0,0.7272727272727273,0.0
+Mark Dixon,mark@markdixon.tech,markrendle,mark@markrendle.net,0.5,1.0,0.0,0.1333333333333333,0.0,0.5714285714285714,0.0
+Mark Seemann,mark@ploeh.dk,MarkCBB,mark@markcortada.com,0.42105263157894735,1.0,0.0,0.2857142857142857,0.0,0.7272727272727273,0.0
+Mark Seemann,mark@ploeh.dk,markrendle,mark@markrendle.net,0.5454545454545454,1.0,0.0,0.3529411764705882,0.0,0.5714285714285714,0.0
+MarkCBB,mark@markcortada.com,markrendle,mark@markrendle.net,0.47058823529411764,1.0,0.0,0.0,0.0,0.47058823529411764,1.0
+Marlon Regenhardt,m.regenhardt@softfair.de,Marlon Regenhardt,marlon.r@hotmail.de,1.0,0.4,0.25,0.25,0.0,1.0,1.0
+Martin Costello,martin@martincostello.com,martincostello,martin@martincostello.com,0.9655172413793104,1.0,0.0,0.7272727272727273,0.0,0.6,0.0
+Martin Stenhoff,martin.stenhoff@team.telstra.com,Martin Stenhoff,martinstenhoff@users.noreply.github.com,1.0,0.9655172413793104,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Master T,tom.deseyn@gmail.com,Tom Deseyn,tom.deseyn@gmail.com,0.33333333333333337,1.0,0.33333333333333337,0.5,0.0,0.2222222222222222,0.0
+Masters,ceo@dustinsoftware.com,Masters,dustin.masters@olo.com,1.0,0.11764705882352944,0.0,0.0,0.0,1.0,1.0
+Matt Ferderer,matt@mattferderer.com,Matt Hetherington,matt@hetherington.tv,0.5333333333333333,1.0,0.25,0.0,0.0,1.0,0.30000000000000004
+Matt Mitchell,mmitche@microsoft.com,mmitche,mmitche@microsoft.com,0.7,1.0,0.0,0.8,0.0,0.36363636363636365,0.0
+Medeni Baykal,medeni@muhammedbaykal.com,muhammed baykal,medeni@muhammedbaykal.com,0.7142857142857143,1.0,0.0,0.1428571428571429,0.0,0.4285714285714286,1.0
+Meir Blachman,meirblachman@gmail.com,Meir017,meirblachman@gmail.com,0.4,1.0,0.0,0.1333333333333333,0.0,0.7272727272727273,0.0
+Michael Hawkins,badger@badgercode.co.uk,The Gitter Badger,badger@gitter.im,0.25,1.0,0.30000000000000004,0.19999999999999996,0.0,0.4,0.09999999999999998
+Michelle McDaniel,adiaaida@gmail.com,Michelle McDaniel,michelm@microsoft.com,1.0,0.1333333333333333,0.5,0.5,0.0,1.0,1.0
+Mikael Mengistu,mikaelm12@users.noreply.github.com,Mikael Mengistu,mikaelm@mit.edu,1.0,0.875,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Mikael Mengistu,mikaelm12@users.noreply.github.com,Mikael Mengistu,mimengis@microsoft.com,1.0,0.3529411764705882,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Mikael Mengistu,mikaelm12@users.noreply.github.com,MikaelMengistu,ethmengistu7@gmail.com,0.9655172413793104,0.19047619047619047,0.0,0.7272727272727273,0.0,0.6,0.0
+Mikael Mengistu,mikaelm@mit.edu,Mikael Mengistu,mimengis@microsoft.com,1.0,0.4,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Mikael Mengistu,mikaelm@mit.edu,MikaelMengistu,ethmengistu7@gmail.com,0.9655172413793104,0.21052631578947367,0.0,0.7272727272727273,0.0,0.6,0.0
+Mikael Mengistu,mimengis@microsoft.com,MikaelMengistu,ethmengistu7@gmail.com,0.9655172413793104,0.6,0.0,0.7272727272727273,0.0,0.6,0.0
+Mikael Mengistu,mimengis@microsoft.com,unknown,mimengis@microsoft.com,0.18181818181818177,1.0,0.0,0.1333333333333333,0.0,0.15384615384615385,0.0
+Mike Lorbetske,mike.lorbetske@n3-p.com,Mike Lorbetske,mlorbe@microsoft.com,1.0,0.6,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Milena Hristova,mhristova@microsoft.com,Milena Hristova,milena.hristova12@gmail.com,1.0,0.6923076923076923,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Mitch Denny,midenn@microsoft.com,Mitch Denny,mitchdenny@outlook.com,1.0,0.75,0.0,0.0,0.0,1.0,1.0
+Mugdha Kulkarni,mugdhak@microsoft.com,Mugdha Kulkarni,mughdak@microsoft.com,1.0,0.8571428571428572,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Mukul Sabharwal,mjsabby@gmail.com,Mukul Sabharwal,muks@microsoft.com,1.0,0.36363636363636365,0.1428571428571429,0.1428571428571429,0.0,1.0,1.0
+Murat Girgin,girgin@gmail.com,Murat Girgin,murat@girg.in,1.0,0.18181818181818177,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+N. Taylor Mullen,nimullen@microsoft.com,NTaylorMullen,nimullen@microsoft.com,0.9285714285714286,1.0,0.0,0.9230769230769231,0.0,0.1428571428571429,0.0
+Nate McMaster,nate.mcmaster@gmail.com,Nate McMaster,nate.mcmaster@microsoft.com,1.0,1.0,0.5,0.5,0.0,1.0,1.0
+Nate McMaster,nate.mcmaster@gmail.com,Nate McMaster,natemcmaster@users.noreply.github.com,1.0,0.96,0.5,0.5,0.0,1.0,1.0
+Nate McMaster,nate.mcmaster@gmail.com,Nate McMaster (automated),nate.mcmaster@microsoft.com,0.7222222222222222,1.0,0.2727272727272727,0.5,0.0,1.0,0.6153846153846154
+Nate McMaster,nate.mcmaster@microsoft.com,Nate McMaster,natemcmaster@users.noreply.github.com,1.0,0.96,0.5,0.5,0.0,1.0,1.0
+Nate McMaster,nate.mcmaster@microsoft.com,Nate McMaster (automated),nate.mcmaster@microsoft.com,0.7222222222222222,1.0,0.2727272727272727,0.5,0.0,1.0,0.6153846153846154
+Nate McMaster,natemcmaster@users.noreply.github.com,Nate McMaster (automated),nate.mcmaster@microsoft.com,0.7222222222222222,0.96,0.2727272727272727,0.5,0.0,1.0,0.6153846153846154
+Nathanael Marchand,nathanael.marchand@outlook.com,Nathanael Marchand,nmarchand@la-francaise.com,1.0,0.6666666666666667,0.47058823529411764,0.47058823529411764,0.0,1.0,1.0
+Nicholas Nelson,nicholaspnelson@hotmail.com,Nicholas P Nelson,nnelson1@insight.rr.com,0.9375,0.6086956521739131,0.375,0.4285714285714286,0.0,1.0,0.8571428571428572
+Nicholas Ventimiglia,nick@avariceonline.com,Nicholas Ventimiglia,nventimiglia@playtika.com,1.0,0.25,0.42105263157894735,0.42105263157894735,0.0,1.0,1.0
+Nikita Potapenko,18706421+Potapy4@users.noreply.github.com,Nikita Potapenko,dev.potapy4@hotmail.com,1.0,0.4444444444444444,0.2666666666666667,0.2666666666666667,0.0,1.0,1.0
+"Nikolei, Stefan",stefan.nikolei@warema.de,Stefan Nikolei,stefan@nikolei.eu,0.5,0.6,1.0,1.0,0.0,0.15384615384615385,0.15384615384615385
+Nolan Glore,nglore@microsoft.com,Nolan Glore,nolan.glore@gmail.com,1.0,0.7058823529411764,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Olivier Lefebvre,aguacongas@gmail.com,Olivier Lefebvre,olivier.lefebvre@live.com,1.0,0.07692307692307687,0.4,0.4,0.0,1.0,1.0
+PRIYANSHU AGRAWAL,priyanshuagrawal@outlook.com,Priyanshu Agrawal,priyanshuagrawal@outlook.com,1.0,1.0,0.25,0.25,0.0,1.0,1.0
+Paul Knopf,pauldotknopf@gmail.com,pauldotknopf,pauldotknopf@gmail.com,0.8181818181818181,1.0,0.0,0.5882352941176471,0.0,0.5,0.0
+Pavel Savara,pavel.savara@gmail.com,Pavel Savara,pavelsavara@microsoft.com,1.0,0.9565217391304348,0.36363636363636365,0.36363636363636365,0.0,1.0,1.0
+Pavel Savara,pavel.savara@gmail.com,pavelsavara,pavel.savara@gmail.com,0.9565217391304348,1.0,0.0,0.7058823529411764,0.0,0.625,0.0
+Pavel Savara,pavelsavara@microsoft.com,pavelsavara,pavel.savara@gmail.com,0.9565217391304348,0.9565217391304348,0.0,0.7058823529411764,0.0,0.625,0.0
+Pawel Kadluczka,moozzyk@gmail.com,Pawel Kadluczka,moozzyk@users.noreply.github.com,1.0,1.0,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Pawel Kadluczka,moozzyk@gmail.com,Pawel Kadluczka,pawelka@microsoft.com,1.0,0.1428571428571429,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Pawel Kadluczka,moozzyk@gmail.com,moozzyk,moozzyk@gmail.com,0.18181818181818177,1.0,0.0,0.25,0.0,0.0,0.0
+Pawel Kadluczka,moozzyk@users.noreply.github.com,Pawel Kadluczka,pawelka@microsoft.com,1.0,0.1428571428571429,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Pawel Kadluczka,moozzyk@users.noreply.github.com,moozzyk,moozzyk@gmail.com,0.18181818181818177,1.0,0.0,0.25,0.0,0.0,0.0
+Pawel Kadluczka,pawelka@microsoft.com,moozzyk,pawelka@microsoft.com,0.18181818181818177,1.0,0.0,0.25,0.0,0.0,0.0
+Peter Blazejewicz,peter.blazejewicz@gmail.com,Peter Blazejewicz,peterblazejewicz@users.noreply.github.com,1.0,0.9696969696969697,0.25,0.25,0.0,1.0,1.0
+Peter Blazejewicz,peter.blazejewicz@gmail.com,Piotr Błażejewicz (Peter Blazejewicz),peterblazejewicz@users.noreply.github.com,0.6538461538461539,0.9696969696969697,0.2941176470588235,0.125,0.0,0.6,0.55
+Peter Blazejewicz,peterblazejewicz@users.noreply.github.com,Piotr Błażejewicz (Peter Blazejewicz),peterblazejewicz@users.noreply.github.com,0.6538461538461539,1.0,0.2941176470588235,0.125,0.0,0.6,0.55
+Peter Hsu,shhsu@microsoft.com,Shih-Ying Hsu,shhsu@microsoft.com,0.38095238095238093,1.0,0.0,0.18181818181818177,0.0,0.0,1.0
+Peter Hsu,shhsu@microsoft.com,shhsu,shhsu@microsoft.com,0.4285714285714286,1.0,0.0,0.75,0.0,0.0,0.0
+Philipp Voronin,fvoronin@gmail.com,fvoronin,fvoronin@gmail.com,0.6086956521739131,1.0,0.0,0.9333333333333333,0.0,0.1333333333333333,0.0
+Piotr Wosiek,piotr.m.wosiek@gmail.com,Piotr Wosiek,piotrwosiek@onet.eu,1.0,0.88,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Praburaj,prabht@PRABHT-LAPTOP.redmond.corp.microsoft.com,Praburaj,praburaj.t@microsoft.com,1.0,0.625,0.0,0.0,0.0,1.0,1.0
+Praburaj,praburaj.t@microsoft.com,Praburaj Thiagarajan,praburaj.t@microsoft.com,0.5714285714285714,1.0,0.42105263157894735,0.0,0.0,1.0,0.0
+Prafull Bhosale,prbhosal@microsoft.com,prafullbhosale,bhosale.praful@gmail.com,0.9655172413793104,0.5454545454545454,0.0,0.6666666666666667,0.0,0.6666666666666667,0.0
+Pranav K,prkrishn@hotmail.com,Pranav Krishnamoorthy,prkrishn@microsoft.com,0.5517241379310345,1.0,0.30000000000000004,0.0,0.0,1.0,0.1333333333333333
+Rafiki Assumani,87031580+rafikiassumani-msft@users.noreply.github.com,Rafiki Assumani,87031580+rafikiassumaniMSFT@users.noreply.github.com,1.0,0.8363636363636364,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Rick Anderson,3605364+Rick-Anderson@users.noreply.github.com,Rick Anderson,riande@microsoft.com,1.0,0.2962962962962963,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Rick Anderson,riande@microsoft.com,riande,riande@microsoft.com,0.631578947368421,1.0,0.0,0.5714285714285714,0.0,0.4,0.0
+Robin Sue,robinsue@live.de,Suchiman,robinsue@live.de,0.23529411764705888,1.0,0.0,0.36363636363636365,0.0,0.3076923076923077,0.0
+Roma Marusyk,Marusyk@users.noreply.github.com,Roman Marusyk,Marusyk@users.noreply.github.com,0.96,1.0,0.36363636363636365,0.33333333333333337,0.0,0.8888888888888888,1.0
+Ronan,burkuscat@gmail.com,Ronan Burke,burkuscat@gmail.com,0.625,1.0,0.19999999999999996,0.0,0.0,1.0,0.0
+Rowan Miller,mail@romiller.com,Rowan Miller,rowanmiller@users.noreply.github.com,1.0,0.0,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Rowan Miller,mail@romiller.com,rowanmiller,mail@romiller.com,0.9565217391304348,1.0,0.0,0.7058823529411764,0.0,0.625,0.0
+Rowan Miller,rowanmiller@users.noreply.github.com,rowanmiller,mail@romiller.com,0.9565217391304348,0.0,0.0,0.7058823529411764,0.0,0.625,0.0
+Ryan Brandenburg,rybrande@microsoft.com,Ryan nopush,rybrande@microsoft.com,0.5185185185185186,1.0,0.19999999999999996,0.4,0.0,1.0,0.23529411764705888
+Ryan Brandenburg,rybrande@microsoft.com,ryanbrandenburg,rybrande@microsoft.com,0.967741935483871,1.0,0.0,0.8461538461538461,0.0,0.42105263157894735,0.0
+Ryan Brandenburg,rybrande@microsoft.com,unknown,rybrande@RyanB-01.redmond.corp.microsoft.com,0.26086956521739135,1.0,0.0,0.2222222222222222,0.0,0.18181818181818177,0.0
+Ryan Nowak,nowakra@gmail.com,Ryan Nowak,rynowak@microsoft.com,1.0,0.7142857142857143,0.2222222222222222,0.2222222222222222,0.0,1.0,1.0
+Ryan Nowak,rynowak@microsoft.com,unknown,rynowak@RYNOWAK-LEFTY.redmond.corp.microsoft.com,0.47058823529411764,1.0,0.0,0.5,0.0,0.18181818181818177,0.0
+Ryan nopush,rybrande@microsoft.com,ryanbrandenburg,rybrande@microsoft.com,0.46153846153846156,1.0,0.0,0.19047619047619047,0.0,0.42105263157894735,0.0
+Ryan nopush,rybrande@microsoft.com,unknown,rybrande@RyanB-01.redmond.corp.microsoft.com,0.33333333333333337,1.0,0.0,0.3076923076923077,0.0,0.18181818181818177,0.0
+Ryouko Konpaku,36291250+RyoukoKonpaku@users.noreply.github.com,Ryouko Konpaku,ryoukoasakura18@gmail.com,1.0,0.43243243243243246,0.3076923076923077,0.3076923076923077,0.0,1.0,1.0
+Safia Abdalla,safia@microsoft.com,Safia Abdalla,safia@safia.rocks,1.0,1.0,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Sam Harwell,Sam.Harwell@microsoft.com,Sam Harwell,sam.harwell@microsoft.com,1.0,1.0,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Scott Addie,10702007+scottaddie@users.noreply.github.com,Scott Addie,scott.addie@microsoft.com,1.0,0.6666666666666667,0.0,0.0,0.0,1.0,1.0
+Scott Addie,10702007+scottaddie@users.noreply.github.com,Scott Addie,tobias.addie@gmail.com,1.0,0.3870967741935484,0.0,0.0,0.0,1.0,1.0
+Scott Addie,scott.addie@microsoft.com,Scott Addie,tobias.addie@gmail.com,1.0,0.6086956521739131,0.0,0.0,0.0,1.0,1.0
+Sebastien Ros,sebastien.ros@microsoft.com,Sebastien Ros,sebastienros@gmail.com,1.0,0.96,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Sebastien Ros,sebastien.ros@microsoft.com,Sébastien Ros,sebastienros@gmail.com,1.0,0.96,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Sebastien Ros,sebastienros@gmail.com,Sébastien Ros,sebastienros@gmail.com,1.0,1.0,0.16666666666666663,0.16666666666666663,0.0,1.0,1.0
+Shih-Ying Hsu,shhsu@microsoft.com,shhsu,shhsu@microsoft.com,0.5882352941176471,1.0,0.0,0.75,0.0,0.46153846153846156,0.0
+Sornakumar,sornaks@microsoft.com,sornaks,sornaks@microsoft.com,0.7058823529411764,1.0,0.0,0.0,0.0,0.7058823529411764,1.0
+Stan,stanislavromanov@users.noreply.github.com,stanislavromanov,stanislavromanov@outlook.com,0.4,1.0,0.0,0.0,0.0,0.4,1.0
+Stefan Nikolei,stefan@nikolei.eu,Stefan Rajkovic,stefan@stefanrajkovic.com,0.6896551724137931,1.0,0.1428571428571429,0.15384615384615385,0.0,1.0,0.4
+Stephan,stephantroyer@live.at,Stephan Troyer,stephantroyer@live.at,0.6666666666666667,1.0,0.3076923076923077,0.0,0.0,1.0,0.0
+Stephen Brown,steve@evolvedlight.co.uk,Steve Smith,steve@kentsmiths.com,0.41666666666666663,1.0,0.5,0.0,0.0,0.6666666666666667,0.0
+Stephen Toub,stoub@microsoft.com,stephentoub,stoub@microsoft.com,0.9565217391304348,1.0,0.0,0.5333333333333333,0.0,0.7777777777777778,0.0
+Steve Sanderson,SteveSandersonMS@users.noreply.github.com,Steve Sanderson,stevesa@microsoft.com,1.0,0.4347826086956522,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Steve Sanderson,SteveSandersonMS@users.noreply.github.com,SteveSandersonMS,stevesa@microsoft.com,0.9032258064516129,0.4347826086956522,0.0,0.72,0.0,0.47619047619047616,0.0
+Steve Sanderson,stevesa@microsoft.com,SteveSandersonMS,stevesa@microsoft.com,0.9032258064516129,1.0,0.0,0.72,0.0,0.47619047619047616,0.0
+Steven T. Cramer,SteveTCramer@gmail.com,Steven T. Cramer,Steven.Cramer@TimeWarp.Enterprises,1.0,0.88,0.2857142857142857,0.2857142857142857,0.0,1.0,1.0
+Stuart Lang,stuart.b.lang@gmail.com,stuart.lang@just-eat.com,stuart.lang@just-eat.com,0.6451612903225806,0.9166666666666666,0.0,0.33333333333333337,0.0,0.46153846153846156,0.0
+Suhas Joshi,suhasbjoshi@hotmail.com,suhasj,suhasbjoshi@hotmail.com,0.7058823529411764,1.0,0.0,0.36363636363636365,0.0,0.9090909090909091,0.0
+Surayya Huseyn Zada,114938397+surayya-MS@users.noreply.github.com,Surayya Huseyn Zada,shuseynzada@microsoft.com,1.0,0.25806451612903225,0.33333333333333337,0.33333333333333337,0.0,1.0,1.0
+Surayya Huseyn Zada,114938397+surayya-MS@users.noreply.github.com,surayya-MS,114938397+surayya-MS@users.noreply.github.com,0.5714285714285714,1.0,0.0,0.30000000000000004,0.0,0.875,0.0
+Tanay Parikh,TanayParikh@users.noreply.github.com,Tanay Parikh,taparik@microsoft.com,1.0,0.5555555555555556,0.18181818181818177,0.18181818181818177,0.0,1.0,1.0
+Theodore Tsirpanis,12659251+teo-tsirpanis@users.noreply.github.com,Theodore Tsirpanis,teo@tsirpanis.gr,1.0,0.24,0.23529411764705888,0.23529411764705888,0.0,1.0,1.0
+Thomas Hermann,novascreen@gmail.com,Thomas Hermann,thomas.hermann@fcvinteractive.com,1.0,0.41666666666666663,0.46153846153846156,0.46153846153846156,0.0,1.0,1.0
+Thomas L. Kjeldsen,tlk@closureconsulting.com,Thomas L. Kjeldsen,tlk@users.noreply.github.com,1.0,1.0,0.125,0.125,0.0,1.0,1.0
+Thomas Levesque,1864281+thomaslevesque@users.noreply.github.com,Thomas Levesque,thomaslevesque@users.noreply.github.com,1.0,0.7777777777777778,0.1428571428571429,0.1428571428571429,0.0,1.0,1.0
+TimTIM,i@timtim.hk,TimTim,i@timtim.hk,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+Tugberk Ugurlu,tugberk@outlook.com,tugberkugurlu,tugberkugurlu@gmail.com,0.962962962962963,0.7,0.0,0.631578947368421,0.0,0.7,0.0
+Victor Hurdugaci,victor.hurdugaci@microsoft.com,Victor Hurdugaci,victorhurdugaci@users.noreply.github.com,1.0,0.967741935483871,0.1333333333333333,0.1333333333333333,0.0,1.0,1.0
+Weihan Li,7604648+WeihanLi@users.noreply.github.com,Weihan Li,weihanli@outlook.com,1.0,0.5,0.25,0.25,0.0,1.0,1.0
+Will Godbe,wigodbe@microsoft.com,William Godbe,wigodbe@microsoft.com,0.8695652173913043,1.0,0.0,0.0,0.0,0.7272727272727273,1.0
+Will Godbe,wigodbe@microsoft.com,wtgodbe,wigodbe@microsoft.com,0.7058823529411764,1.0,0.0,0.8333333333333334,0.0,0.18181818181818177,0.0
+William Godbe,wigodbe@microsoft.com,wtgodbe,wigodbe@microsoft.com,0.6,1.0,0.0,0.8333333333333334,0.0,0.1428571428571429,0.0
+Wouter Huysentruit,wouter_huysentruit@hotmail.com,huysentruitw,wouter_huysentruit@hotmail.com,0.7333333333333334,1.0,0.0,0.9565217391304348,0.0,0.33333333333333337,0.0
+WuYafeng,wuyafeng909099000@qq.com,WuYafeng,yafeng.wu@outlook.com,1.0,0.46153846153846156,0.0,0.0,0.0,1.0,1.0
+Yanbing Shi,bangbing@gmail.com,Yanbing Shi,yashi@microsoft.com,1.0,0.3076923076923077,0.19999999999999996,0.19999999999999996,0.0,1.0,1.0
+Yishai Galatzer,yigalatz@microsoft.com,YishaiGalatzer,yigalatz@microsoft.com,0.9655172413793104,1.0,0.0,0.7272727272727273,0.0,0.6,0.0
+Youngjune Hong,yjhong@microsoft.com,unknown,yjhong@yjhong90.redmond.corp.microsoft.com,0.47619047619047616,1.0,0.0,0.36363636363636365,0.0,0.375,0.0
+Youssef Victor,31348972+Youssef1313@users.noreply.github.com,Youssef Victor,youssefvictor00@gmail.com,1.0,0.34285714285714286,0.15384615384615385,0.15384615384615385,0.0,1.0,1.0
+Yves Marx,ymarx@wanadoo.fr,Yves57,ymarx@wanadoo.fr,0.5333333333333333,1.0,0.0,0.0,0.0,0.8,0.0
+Yves57,Yves57@users.noreply.github.com,Yves57,ymarx@wanadoo.fr,1.0,0.0,0.0,0.0,0.0,1.0,1.0
+dannyBies,danny_bies@live.nl,dannyBies,dannyvdbiezen@outlook.com,1.0,0.6956521739130435,0.0,0.0,0.0,1.0,1.0
+danroth27,danroth27@hotmail.com,danroth27,daroth@microsoft.com,1.0,0.8,0.0,0.0,0.0,1.0,1.0
+dotnet bot,dotnet-bot@dotnetfoundation.org,dotnet-bot,dotnet-bot@microsoft.com,0.9473684210526316,1.0,0.0,0.5,0.0,0.8,0.0
+dotnet-maestro-bot,dotnet-maestro-bot@microsoft.com,dotnet-maestro[bot],42748379+dotnet-maestro[bot]@users.noreply.github.com,1.0,0.7391304347826086,0.0,0.0,0.0,1.0,1.0
+dotnet-maestro-bot,dotnet-maestro-bot@microsoft.com,dotnet-maestro[bot],dotnet-maestro[bot]@users.noreply.github.com,1.0,0.9189189189189189,0.0,0.0,0.0,1.0,1.0
+dotnet-maestro[bot],42748379+dotnet-maestro[bot]@users.noreply.github.com,dotnet-maestro[bot],dotnet-maestro[bot]@users.noreply.github.com,1.0,0.8085106382978724,0.0,0.0,0.0,1.0,1.0
+heXelium,hexelium@gmail.com,hexelium,hexelium@gmail.com,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+hishamco,hishamco_2007@hotmail.com,hishamco,hishamco_2007@yahoo.com,1.0,1.0,0.0,0.0,0.0,1.0,1.0
+huysentruitw,wouter@huysentruit.be,huysentruitw,wouter_huysentruit@hotmail.com,1.0,0.5,0.0,0.0,0.0,1.0,1.0
+jacalvar,jacalvar@microsoft.com,javiercn,jacalvar@microsoft.com,0.5,1.0,0.0,0.0,0.0,0.5,1.0
+juanam,jcagme@gmail.com,juanam,juanam@microsoft.com,1.0,0.5,0.0,0.0,0.0,1.0,1.0
+kamehrot,kanchanm@microsoft.com,kanchanm,kanchanm@microsoft.com,0.375,1.0,0.0,0.0,0.0,0.375,1.0
+kishan.anem,kishan.anem@live.com,kishanAnem,kishan3034@gmail.com,1.0,0.5714285714285714,0.0,0.0,0.0,1.0,1.0
+moozzyk,moozzyk@gmail.com,moozzyk,pawelka@microsoft.com,1.0,0.1428571428571429,0.0,0.0,0.0,1.0,1.0
+pan-wang,pan-wang@hotmail.com,pan-wang,panwang@microsoft.com,1.0,0.9333333333333333,0.0,0.0,0.0,1.0,1.0
+ryanbrandenburg,rybrande@microsoft.com,unknown,rybrande@RyanB-01.redmond.corp.microsoft.com,0.2727272727272727,1.0,0.0,0.0,0.0,0.2727272727272727,1.0
+tushar gupta,tushargupta51@gmail.com,unknown,tushargupta51@gmail.com,0.10526315789473684,1.0,0.0,0.16666666666666663,0.0,0.15384615384615385,0.0
+unknown,asplab@PROJECTK-TC-AG1.redmond.corp.microsoft.com,unknown,asplab@PROJECTK-TC-AG2.redmond.corp.microsoft.com,0.0,0.0,0.0,0.0,0.9011114231649514,0.0,0.0
+unknown,asplab@PROJECTK-TC-AG1.redmond.corp.microsoft.com,unknown,asplab@PROJECTK-TC-AG4.redmond.corp.microsoft.com,0.0,0.0,0.0,0.0,0.9011114231649514,0.0,0.0
+unknown,asplab@PROJECTK-TC-AG2.redmond.corp.microsoft.com,unknown,asplab@PROJECTK-TC-AG4.redmond.corp.microsoft.com,0.0,0.0,0.0,0.0,0.9011114231649514,0.0,0.0
+あまみや ゆうこ,1@1234.sh,雨宮丶優子,1@1234.sh,0.0,1.0,0.0,0.0,0.0,0.0,0.0
